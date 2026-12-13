@@ -1,0 +1,11 @@
+# Wokwi for VS Code project config.
+# Open THIS folder (firmware/wokwi) in VS Code, then F1 -> "Wokwi: Start Simulator".
+[wokwi]
+version = 1
+firmware = 'build/voltiq_wokwi.ino.bin'
+elf = 'build/voltiq_wokwi.ino.elf'
+
+# Forward the simulated ESP32's UART0 to a local TCP port (RFC2217).
+# voltiq-bridge connects to 127.0.0.1:4000 and reads the JSON lines.
+# Keep the simulator tab visible in VS Code: Wokwi pauses when it is hidden.
+rfc2217ServerPort = 4000

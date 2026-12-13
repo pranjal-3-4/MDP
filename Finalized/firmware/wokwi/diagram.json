@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "author": "Aarush Sood",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "board-esp32-devkit-c-v4", "id": "esp", "top": -145.66, "left": -92.3, "attrs": {} },
+    {
+      "type": "wokwi-lcd2004",
+      "id": "lcd1",
+      "top": -195.2,
+      "left": 380,
+      "attrs": { "pins": "i2c" }
+    },
+    { "type": "wokwi-potentiometer", "id": "pot1", "top": -346.9, "left": 191.8, "attrs": {} },
+    { "type": "wokwi-potentiometer", "id": "pot2", "top": -356.5, "left": -163.4, "attrs": {} }
+  ],
+  "connections": [
+    [ "esp:TX", "$serialMonitor:RX", "", [] ],
+    [ "esp:RX", "$serialMonitor:TX", "", [] ],
+    [ "esp:5V", "lcd1:VCC", "purple", [ "h0" ] ],
+    [ "esp:GND.1", "lcd1:GND", "purple", [ "h-20.71", "v68.34", "h230.4" ] ],
+    [ "esp:21", "lcd1:SDA", "cyan", [ "h0" ] ],
+    [ "esp:22", "lcd1:SCL", "cyan", [ "h0" ] ],
+    [ "pot1:GND", "esp:GND.2", "black", [ "v0" ] ],
+    [ "pot1:VCC", "esp:3V3", "red", [ "v105.6", "h-144.95" ] ],
+    [ "pot1:SIG", "esp:34", "green", [ "v0" ] ],
+    [ "pot2:GND", "esp:GND.2", "black", [ "v28.8", "h105.6" ] ],
+    [ "pot2:SIG", "esp:35", "green", [ "v19.2", "h-38.8", "v115.2" ] ],
+    [ "pot2:VCC", "esp:3V3", "red", [ "v0" ] ]
+  ],
+  "dependencies": {}
+}

@@ -1,0 +1,1 @@
+This extension is loaded by `Start VoltIQ Simulation.command` as a VS Code extension development path. It invokes the already-installed Wokwi extension's documented `wokwi-vscode.start` command after the workspace opens. It does not bundle or replace Wokwi, and it does not store a Wokwi license.

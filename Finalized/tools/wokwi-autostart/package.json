@@ -1,0 +1,10 @@
+{
+  "name": "voltiq-wokwi-autostart",
+  "displayName": "VoltIQ Wokwi Launcher",
+  "description": "Starts the installed Wokwi simulator for the VoltIQ project.",
+  "version": "1.0.0",
+  "publisher": "voltiq-local",
+  "engines": { "vscode": "^1.90.0" },
+  "activationEvents": ["workspaceContains:wokwi.toml"],
+  "main": "extension.js"
+}
